@@ -360,3 +360,9 @@ picture{display:contents}source{display:none}
 a[href="#renovation-projects"]{display:inline-block;padding-block:10px}
 @media(max-height:500px){dialog.zoom{max-height:98vh}dialog.zoom img{max-height:calc(96vh - 68px);margin-inline:auto}dialog.zoom form{padding-top:8px}}
 @media(max-width:345px){.bar{gap:7px}.bar .tel{font-size:14.5px}.menu{padding:8px 11px}}
+
+/* white text over the opening photo: dark shadow plus a soft dark glow behind the paragraph */
+.hero .wrap{text-shadow:0 1px 2px #000000b3,0 2px 10px #000000a6,0 0 28px #00000080}
+.hero .btn{text-shadow:none}.hero .btn.line:not(:hover){text-shadow:0 1px 2px #000000b3,0 2px 10px #000000a6;background:#231a2e73;border-color:#ffffffbf}
+.hero .lead{position:relative;font-weight:500;color:#fff}
+@media(min-width:901px){.hero .lead::before{content:"";position:absolute;inset:-110px -170px;z-index:-1;background:radial-gradient(closest-side,#1a122394,#1a12237a 35%,#1a12233d 65%,#1a122314 85%,#1a122300);pointer-events:none}}
