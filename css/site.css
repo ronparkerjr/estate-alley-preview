@@ -283,3 +283,27 @@ form.eag .ck input{width:24px;height:24px;min-height:0;margin:2px 0 0;accent-col
 /* sturdier cut of the serif at small sizes */
 h3,.quotes blockquote,.living li,.faq summary h2,.kinds h2,.sheet nav a,.places,.contact address .big{font-variation-settings:"opsz" 14}
 .nb{white-space:nowrap}
+/* logo: sharper artwork, cropped from its square */
+.lg{display:block;position:relative;overflow:hidden;height:66px;aspect-ratio:1.7;mix-blend-mode:multiply}
+.lg img,.bar .logo .lg img{position:absolute;max-width:none;width:147%;height:auto;left:-23.5%;top:-66%;margin:0;filter:none}
+.foot .lg{height:92px;margin-bottom:26px;filter:invert(1);mix-blend-mode:screen}
+@media(max-width:899px){.bar .lg{height:56px}}
+/* social */
+.ic{display:inline-grid;place-items:center;width:44px;height:44px}
+.ic svg{width:22px;height:22px;fill:currentColor}
+.soc{display:flex;align-items:center;gap:2px}
+.strip .soc{height:40px;padding:0;margin:0 -10px 0 -14px;gap:0}.strip .ic{width:38px;height:40px}.strip .ic svg{width:19px;height:19px;margin:auto}
+.foot .soc{gap:4px;align-items:center}.foot .soc span{margin-right:10px}.foot .soc .ic{display:inline-grid;padding:0}.foot .ic:hover{color:var(--rose)}
+.contact address .soc{margin-left:-11px}.contact address .soc a{display:inline-grid;padding:0;width:44px}
+.sheet .soc{margin:16px 0 0 -11px}
+.foot img.kw{height:auto;width:176px;filter:none;background:#fff;padding:10px 12px;margin:26px 0 0}
+/* Meagan */
+.bio-top img{max-height:760px;object-position:50% 12%}.bio-top .more{margin-top:18px}
+.msold{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(44px,5vw,80px) clamp(20px,3vw,48px)}
+.msold img{width:100%;aspect-ratio:3/2;object-fit:cover}.msold h3{margin:20px 0 8px;font-size:clamp(25px,2.3vw,34px)}.msold p{max-width:60ch}
+.mrev{columns:2;column-gap:clamp(32px,5vw,88px)}
+.mrev figure{break-inside:avoid;margin-bottom:44px;border-top:1px solid #d9b9b3;padding-top:24px}
+.mrev blockquote{font-size:18px;line-height:1.65}.mrev figcaption{margin-top:14px;font-weight:600}
+@media(max-width:760px){.msold{grid-template-columns:minmax(0,1fr)}.mrev{columns:1}}
+@media(max-width:860px){.bio-top img{max-height:560px}}
+.bio-top h1{font-size:clamp(38px,5vw,84px)}.bio-top h1 span{white-space:nowrap}
