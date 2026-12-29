@@ -73,9 +73,11 @@ const field=(k,f)=>{
     :`<input ${a} type="${f.type||'text'}" maxlength="${f.max}"${f.ac?` autocomplete="${f.ac}"`:''}${f.ph?` placeholder="${esc(f.ph)}"`:''}>`;
   return `<div${w}><label for="${id}">${f.label}${f.opt?' <small>(optional)</small>':''}</label>${c}<p class="er" id="${id}-e"></p></div>`;
 };
+// names for AI browsing agents; without "autosubmit" the visitor still has to press the button
+const TOOL={contact:["send_message","Send Estate Alley Group a general message."],valuation:["request_home_valuation","Request a free home valuation from Estate Alley Group."],buyer:["schedule_buyer_consultation","Request a free buyer consultation with Estate Alley Group."],firsttime:["schedule_first_time_buyer_consultation","Request a free first-time homebuyer consultation with Estate Alley Group."],showing:["request_property_showing","Ask Estate Alley Group to arrange a showing of a home for sale."],question:["ask_real_estate_question","Ask Estate Alley Group a real estate question."],join:["ask_about_joining_team","For real estate agents: ask about joining Estate Alley Group."],property:["find_similar_home","Ask Estate Alley Group about homes like this sold property."]};
 const mount=(box,k)=>{
   const c=FORMS[k],prop=box.dataset.property;
-  box.innerHTML=`<form class="eag" novalidate><input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">${c.f.map(f=>field(k,f)).join('')}<p class="w er" role="alert" data-fail></p><div class="w"><button class="btn">${c.cta}</button>${c.note?`<p class="fine" style="margin-top:18px">${c.note}</p>`:''}</div></form>`;
+  box.innerHTML=`<form class="eag" novalidate toolname="${TOOL[k][0]}" tooldescription="${esc(TOOL[k][1])}"><input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">${c.f.map(f=>field(k,f)).join('')}<p class="w er" role="alert" data-fail></p><div class="w"><button class="btn">${c.cta}</button>${c.note?`<p class="fine" style="margin-top:18px">${c.note}</p>`:''}</div></form>`;
   const form=$('form',box),btn=$('.btn',form),fail=$('[data-fail]',form);
   form.onsubmit=async e=>{
     e.preventDefault();if(form._honey.value)return;

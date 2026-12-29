@@ -308,3 +308,8 @@ h3,.quotes blockquote,.living li,.faq summary h2,.kinds h2,.sheet nav a,.places,
 @media(max-width:860px){.bio-top img{max-height:560px}}
 .bio-top h1{font-size:clamp(38px,5vw,84px)}.bio-top h1 span{white-space:nowrap}
 .mist{background:#f0e9f1}
+/* local search additions */
+.hero h1 small{display:block;font:600 clamp(15px,1.15vw,17px)/1.4 var(--sans);letter-spacing:0;margin-bottom:16px}
+.local summary h3{font:600 clamp(18px,1.4vw,21px)/1.4 var(--sans);margin:0}
+.towns{border-top:1px solid #54435f;margin-top:48px;padding-top:28px;display:flex;flex-wrap:wrap;gap:6px 28px;align-items:baseline}
+.foot .towns h2{width:100%;margin-bottom:4px}.towns a{padding:8px 0}
