@@ -366,3 +366,10 @@ a[href="#renovation-projects"]{display:inline-block;padding-block:10px}
 .hero .btn{text-shadow:none}.hero .btn.line:not(:hover){text-shadow:0 1px 2px #000000b3,0 2px 10px #000000a6;background:#231a2e73;border-color:#ffffffbf}
 .hero .lead{position:relative;font-weight:500;color:#fff}
 @media(min-width:901px){.hero .lead::before{content:"";position:absolute;inset:-110px -170px;z-index:-1;background:radial-gradient(closest-side,#1a122394,#1a12237a 35%,#1a12233d 65%,#1a122314 85%,#1a122300);pointer-events:none}}
+
+/* let the house show: the fade starts lower and stays lighter, the text shadow does the rest */
+@media(min-width:901px){.hero::after{background:linear-gradient(#231a2e00 0,#231a2e00 48%,#231a2e73 72%,#231a2ed1 100%)}
+.hero .lead::before{background:radial-gradient(closest-side,#1a122361,#1a12234d 35%,#1a122326 65%,#1a12230d 85%,#1a122300)}}
+@media(max-width:900px) and (min-height:501px){.hero::after{background:linear-gradient(#231a2e00 0,#231a2e00 38svh,#231a2e80 52svh,#231a2ee0 61svh,#231a2e 65.5svh)}}
+@media(max-height:500px) and (max-width:959px){.hero::after{background:linear-gradient(#231a2e1a,#231a2e8c 60%,#231a2ec7)}}
+.hero h1 small,.hero .lead,.hero .more,.hero .cap{text-shadow:0 0 2px #000000cc,0 1px 5px #000000cc,0 0 16px #000000bf,0 0 30px #00000099}
