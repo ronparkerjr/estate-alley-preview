@@ -1,0 +1,17 @@
+# Lets addresses without ".html" (such as /about) open the matching page on Hostinger
+<IfModule mod_dir.c>
+DirectorySlash Off
+</IfModule>
+<IfModule mod_mime.c>
+AddType image/avif .avif
+AddType image/webp .webp
+AddType font/woff2 .woff2
+</IfModule>
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^\.git - [F,L]
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+[^/])$ /$1.html [L]
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+)/$ /$1.html [R=302,L]
+</IfModule>
