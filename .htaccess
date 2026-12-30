@@ -15,3 +15,9 @@ RewriteRule ^(.+[^/])$ /$1.html [L]
 RewriteCond %{DOCUMENT_ROOT}/$1.html -f
 RewriteRule ^(.+)/$ /$1.html [R=302,L]
 </IfModule>
+# Always check for a newer copy of each page, so updates show without a refresh
+<IfModule mod_headers.c>
+<FilesMatch "\.html$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
