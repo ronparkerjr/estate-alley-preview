@@ -377,9 +377,15 @@ a[href="#renovation-projects"]{display:inline-block;padding-block:10px}
 /* About page: headline on one line so the team's faces show without scrolling */
 .stage.team-lead .wrap{padding-top:clamp(28px,min(4vw,6vh),72px)}
 .stage.team-lead img{margin-top:clamp(4px,1vw,16px)}
-@media(min-width:701px){.stage.team-lead .wrap{grid-template-columns:minmax(0,1fr);gap:14px}.stage.team-lead h1{font-size:clamp(44px,6.1vw,104px);white-space:nowrap}.stage.team-lead .kick{margin-bottom:10px}.stage.team-lead .lead{max-width:88ch}}
+@media(min-width:701px){.stage.team-lead .wrap{grid-template-columns:minmax(0,1fr);gap:14px}.stage.team-lead h1{font-size:clamp(44px,5.9vw,92px);white-space:nowrap}.stage.team-lead .kick{margin-bottom:10px}.stage.team-lead .lead{max-width:88ch}}
 @media(min-width:701px){.stage.team-lead .wrap{gap:20px;position:relative;z-index:1}.stage.team-lead img{margin-top:clamp(-56px,-3vw,-20px)}
-.stage.team-lead:has(.acts) h1{font-size:clamp(35px,5vw,86px)}.stage.team-lead .wrap>div:has(.acts){display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:center}.stage.team-lead .acts{margin:0}}
+.stage.team-lead:has(.acts) h1{font-size:clamp(34px,4.9vw,76px)}.stage.team-lead .wrap>div:has(.acts){display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:center}.stage.team-lead .acts{margin:0}}
 /* short laptop screens: keep page headlines compact so what follows peeks in */
 @media(min-width:901px) and (max-height:700px){.open-pg .wrap{padding-block:44px 40px}.open-pg h1{font-size:clamp(44px,4.6vw,60px);max-width:22ch}}
 @media(max-height:800px){.contact address{position:static}}
+
+/* headlines: the font's sturdier cut, slightly bolder, so thin strokes stay visible on phones */
+h1,h2,h3,.voice blockquote,.prop .big dd,.places,.living li,.faq summary h2,.kinds h2,.sheet nav a,.contact address .big{font-weight:500;font-variation-settings:"opsz" 11}
+.quotes blockquote,.mrev blockquote{font-variation-settings:"opsz" 11}
+@media(min-width:901px) and (max-width:1999px){.hero h1{font-size:clamp(40px,5.1vw,76px)}}
+@media(max-width:345px){.meet.bio-top h1{font-size:36px}}
